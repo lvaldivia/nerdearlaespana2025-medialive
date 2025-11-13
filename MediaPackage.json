@@ -1,0 +1,138 @@
+{
+  "Arn": "arn:aws:medialive:us-east-1:716508744529:channel:8944428",
+  "ChannelClass": "SINGLE_PIPELINE",
+  "Destinations": [
+    {
+      "Id": "38qg2r",
+      "LogicalInterfaceNames": [],
+      "MediaPackageSettings": [
+        {
+          "ChannelId": "demo"
+        }
+      ],
+      "Settings": [],
+      "SrtSettings": []
+    }
+  ],
+  "EgressEndpoints": [
+    {
+      "SourceIp": "44.216.222.35"
+    }
+  ],
+  "EncoderSettings": {
+    "AudioDescriptions": [
+      {
+        "AudioSelectorName": "default",
+        "Name": "audio_7fd1xb"
+      }
+    ],
+    "CaptionDescriptions": [],
+    "OutputGroups": [
+      {
+        "OutputGroupSettings": {
+          "MediaPackageGroupSettings": {
+            "Destination": {
+              "DestinationRefId": "38qg2r"
+            }
+          }
+        },
+        "Outputs": [
+          {
+            "AudioDescriptionNames": [
+              "audio_7fd1xb"
+            ],
+            "CaptionDescriptionNames": [],
+            "OutputName": "dd3q9",
+            "OutputSettings": {
+              "MediaPackageOutputSettings": {}
+            },
+            "VideoDescriptionName": "video_ijro95"
+          }
+        ]
+      }
+    ],
+    "TimecodeConfig": {
+      "Source": "EMBEDDED"
+    },
+    "VideoDescriptions": [
+      {
+        "CodecSettings": {
+          "H264Settings": {
+            "AdaptiveQuantization": "AUTO",
+            "AfdSignaling": "NONE",
+            "Bitrate": 1200000,
+            "ColorMetadata": "INSERT",
+            "EntropyEncoding": "CABAC",
+            "FlickerAq": "ENABLED",
+            "ForceFieldPictures": "DISABLED",
+            "FramerateControl": "SPECIFIED",
+            "FramerateDenominator": 1001,
+            "FramerateNumerator": 30000,
+            "GopBReference": "DISABLED",
+            "GopClosedCadence": 1,
+            "GopNumBFrames": 3,
+            "GopSize": 60,
+            "GopSizeUnits": "FRAMES",
+            "Level": "H264_LEVEL_4_1",
+            "LookAheadRateControl": "MEDIUM",
+            "NumRefFrames": 1,
+            "ParControl": "SPECIFIED",
+            "ParDenominator": 1,
+            "ParNumerator": 1,
+            "Profile": "MAIN",
+            "RateControlMode": "CBR",
+            "ScanType": "PROGRESSIVE",
+            "SceneChangeDetect": "ENABLED",
+            "SpatialAq": "ENABLED",
+            "SubgopLength": "FIXED",
+            "Syntax": "DEFAULT",
+            "TemporalAq": "ENABLED",
+            "TimecodeInsertion": "DISABLED"
+          }
+        },
+        "Height": 432,
+        "Name": "video_ijro95",
+        "RespondToAfd": "NONE",
+        "ScalingBehavior": "DEFAULT",
+        "Sharpness": 50,
+        "Width": 768
+      }
+    ]
+  },
+  "Id": "8944428",
+  "InputAttachments": [
+    {
+      "InputAttachmentName": "DemoDoualaMediaPackage",
+      "InputId": "4480351",
+      "InputSettings": {
+        "AudioSelectors": [],
+        "CaptionSelectors": [],
+        "DeblockFilter": "DISABLED",
+        "DenoiseFilter": "DISABLED",
+        "FilterStrength": 1,
+        "InputFilter": "AUTO",
+        "Smpte2038DataPreference": "IGNORE",
+        "SourceEndBehavior": "CONTINUE"
+      },
+      "LogicalInterfaceNames": []
+    }
+  ],
+  "InputSpecification": {
+    "Codec": "AVC",
+    "MaximumBitrate": "MAX_20_MBPS",
+    "Resolution": "HD"
+  },
+  "LogLevel": "DISABLED",
+  "Maintenance": {
+    "MaintenanceDay": "SATURDAY",
+    "MaintenanceStartTime": "04:00"
+  },
+  "MaintenanceStatus": "",
+  "MaintenanceWindow": "SATURDAY_0400",
+  "Name": "MediaPackage",
+  "PipelineDetails": [],
+  "PipelinesRunningCount": 0,
+  "RoleArn": "arn:aws:iam::716508744529:role/MediaLiveAccessRole",
+  "State": "IDLE",
+  "Tags": {}
+}
